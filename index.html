@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025年度 大学入試英語 演習ポータル</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        // Tailwindのデフォルト設定を使用
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="bg-sky-600 text-white p-2 rounded-lg font-bold text-xl">Eng</span>
+                <h1 class="text-xl font-bold text-slate-800">大学入試英語 2025 <span class="text-slate-400 text-sm font-normal ml-2">演習データベース</span></h1>
+            </div>
+            <nav class="hidden md:flex gap-6">
+                <a href="#level1" class="text-slate-600 hover:text-sky-600 font-medium transition">Level 1: 基礎・標準</a>
+                <a href="#level2" class="text-slate-600 hover:text-sky-600 font-medium transition">Level 2: 応用・発展</a>
+                <a href="#level3" class="text-slate-600 hover:text-sky-600 font-medium transition">Level 3: 難関・深化</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="bg-sky-700 text-white py-12 mb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">目標に合わせた最適な演習を。</h2>
+            <p class="text-sky-100 text-lg max-w-2xl">
+                2025年度の最新入試問題（全37問）を難易度別・ジャンル別に分類しました。
+                現在の英語力（英検・CSEスコア）に合わせて問題を選択し、効果的に実力を伸ばしましょう。
+            </p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-16">
+
+        <!-- Level 1 Section -->
+        <section id="level1">
+            <div class="flex items-center gap-4 mb-6 border-b border-slate-200 pb-2">
+                <div class="bg-green-100 text-green-700 px-4 py-1 rounded-full font-bold text-sm border border-green-200">CSE 1950 ~ 2150</div>
+                <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+                    <span class="text-green-500">●</span> Level 1: 基礎・標準
+                    <span class="text-sm font-normal text-slate-500 ml-2">（英検2級合格圏内）</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="level1-container">
+                <!-- Javascript will populate this -->
+            </div>
+        </section>
+
+        <!-- Level 2 Section -->
+        <section id="level2">
+            <div class="flex items-center gap-4 mb-6 border-b border-slate-200 pb-2">
+                <div class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full font-bold text-sm border border-blue-200">CSE 2150 ~ 2300</div>
+                <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+                    <span class="text-blue-500">●</span> Level 2: 応用・発展
+                    <span class="text-sm font-normal text-slate-500 ml-2">（GMARCH・地方国公立レベル）</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="level2-container">
+                <!-- Javascript will populate this -->
+            </div>
+        </section>
+
+        <!-- Level 3 Section -->
+        <section id="level3">
+            <div class="flex items-center gap-4 mb-6 border-b border-slate-200 pb-2">
+                <div class="bg-purple-100 text-purple-700 px-4 py-1 rounded-full font-bold text-sm border border-purple-200">CSE 2300 ~</div>
+                <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+                    <span class="text-purple-500">●</span> Level 3: 難関・深化
+                    <span class="text-sm font-normal text-slate-500 ml-2">（早慶・医学部・難関国公立レベル）</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="level3-container">
+                <!-- Javascript will populate this -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="mb-2">2025年度 大学入試英語演習データベース</p>
+            <p class="text-sm text-slate-500">For Educational Use Only. ECC ベストワン 藍住</p>
+        </div>
+    </footer>
+
+    <script>
+        // Data Structure
+        const problems = [
+            // Level 1
+            { id: 9, level: 1, uni: "亜細亜大学", faculty: "経営・経済 他", type: "会話文", title: "大学教科書の購入", cse: 1950, desc: "新入生が職員に教科書の買い方を尋ねる会話。日常的なやり取りと情報の聞き取りがポイント。" },
+            { id: 28, level: 1, uni: "関東学院大学", faculty: "全学部", type: "エッセイ", title: "ボディランゲージの東西比較", cse: 1950, desc: "異文化における非言語コミュニケーションの違いについて。具体例の対比を読み解く。" },
+            { id: 5, level: 1, uni: "麗澤大学", faculty: "国際・経済 他", type: "論説(整序)", title: "火星への移住", cse: 2000, desc: "人類の火星移住計画と課題について。文法知識を用いた整序問題。" },
+            { id: 27, level: 1, uni: "明治学院大学", faculty: "全学部", type: "会話文", title: "「もったいない」キャンペーン", cse: 2000, desc: "環境問題とMOTTAINAI精神について。会話の流れと発言者の意図を把握する。" },
+            { id: 37, level: 1, uni: "神戸学院大学", faculty: "全学部", type: "論説", title: "人間の目の構造と健康", cse: 2000, desc: "目の機能と現代人特有の健康リスクについて。自然科学系の基礎的な語彙と発音・アクセント。" },
+            { id: 2, level: 1, uni: "北星学園大学", faculty: "文・経済", type: "論説", title: "雪とヨーロッパの歴史", cse: 2050, desc: "大雪が歴史的事件に与えた影響について。具体的なエピソードの読解。" },
+            { id: 3, level: 1, uni: "北星学園大学", faculty: "文・経済", type: "論説", title: "ライラックの花", cse: 2050, desc: "ライラックの特徴と歴史について。情報検索（スキャニング）能力を養う。" },
+            { id: 19, level: 1, uni: "駒澤大学", faculty: "全学部", type: "論説(グラフ)", title: "クマの襲撃データの読解", cse: 2050, desc: "日本におけるクマの出没・襲撃件数の増加について。グラフと英文を照合するデータ読解。" },
+            { id: 20, level: 1, uni: "白百合女子大学", faculty: "文・人間総合", type: "論説", title: "現代女性の睡眠不足", cse: 2050, desc: "現代社会における睡眠不足の現状と原因について。因果関係の把握。" },
+            { id: 24, level: 1, uni: "日本大学", faculty: "N方式", type: "論説(整序)", title: "薬用植物と現代医学", cse: 2050, desc: "薬草の歴史と現代医学への応用。文脈に合った整序英作文。" },
+            { id: 29, level: 1, uni: "大阪学院大学", faculty: "全学部", type: "論説", title: "フロリダの人口急増", cse: 2050, desc: "コロナ禍での人口移動と経済的要因。数値データの読み取り。" },
+            { id: 15, level: 1, uni: "共立女子大学", faculty: "全学部", type: "論説", title: "オランウータンの薬草利用", cse: 2100, desc: "野生動物による自己治療の発見。科学ニュースと動物行動学。" },
+            { id: 23, level: 1, uni: "日本大学", faculty: "N方式", type: "会話文", title: "研究所への企業出資", cse: 2100, desc: "産学連携の是非についての議論。賛否の対立構造を理解する。" },
+            { id: 25, level: 1, uni: "日本女子大学", faculty: "文", type: "論説", title: "古書の再発見と歴史", cse: 2100, desc: "失われた古書が明かす歴史の修正。時制の把握と歴史ロマン。" },
+            { id: 35, level: 1, uni: "甲南大学", faculty: "全学部", type: "論説", title: "ランドセル問題", cse: 2100, desc: "重すぎる通学カバンの社会問題化。現状分析と解決策。" },
+            { id: 36, level: 1, uni: "甲南大学", faculty: "全学部", type: "論説", title: "コカ・コーラの失敗と教訓", cse: 2100, desc: "マーケティング史に残る失敗事例。ビジネスの教訓と因果関係。" },
+
+            // Level 2
+            { id: 4, level: 2, uni: "東北学院大学", faculty: "全学部", type: "論説", title: "言語学習と共感", cse: 2150, desc: "外国語学習がもたらす人間的成長と共感力。抽象的な主張の理解。" },
+            { id: 30, level: 2, uni: "近畿大学", faculty: "全学部", type: "論説", title: "ピアジェの発達理論", cse: 2150, desc: "児童心理学の基礎理論。定義と具体例の対応関係。" },
+            { id: 8, level: 2, uni: "青山学院大学", faculty: "経済", type: "論説(グラフ)", title: "世界の貧困率の推移", cse: 2200, desc: "コロナ禍が世界の貧困に与えた影響。高度なデータ分析と論理的読解。" },
+            { id: 13, level: 2, uni: "北里大学", faculty: "医", type: "会話文", title: "高齢者の運転免許", cse: 2200, desc: "高齢化社会における運転免許返納問題。議論の論理構成。" },
+            { id: 14, level: 2, uni: "北里大学", faculty: "医", type: "会話文", title: "原油流出事故の影響", cse: 2200, desc: "環境破壊と経済的影響。専門家の見解と語彙の言い換え。" },
+            { id: 10, level: 2, uni: "学習院大学", faculty: "文・理", type: "論説", title: "火山とハワイ諸島", cse: 2250, desc: "地球の営みと生態系の形成。自然科学特有の語法と熟語。" },
+            { id: 11, level: 2, uni: "学習院大学", faculty: "法・経済", type: "論説", title: "世界の出生率低下", cse: 2250, desc: "世界的な人口減少トレンドとその影響。時制の一致と論理展開。" },
+            { id: 18, level: 2, uni: "慶應義塾大学", faculty: "看護医療", type: "エッセイ", title: "北朝鮮の少女と自由", cse: 2250, desc: "脱北者の手記に基づくエッセイ。文脈による整序と物語の理解。" },
+            { id: 26, level: 2, uni: "法政大学", faculty: "経済・社会", type: "論説", title: "ライドシェア解禁", cse: 2250, desc: "日本におけるライドシェア導入の是非。時事問題のメリット・デメリット。" },
+
+            // Level 3
+            { id: 1, level: 3, uni: "産業医科大学", faculty: "医", type: "論説", title: "積極的思考と健康", cse: 2300, desc: "プラセボ効果と病気の関係。医療系テーマの高度な語彙力。" },
+            { id: 12, level: 3, uni: "北里大学", faculty: "医", type: "論説", title: "人類の自立と文明", cse: 2300, desc: "文明の黎明期と人類の進化。多義語と歴史的背景。" },
+            { id: 31, level: 3, uni: "関西学院大学", faculty: "全学部", type: "論説", title: "動物の言語理解", cse: 2300, desc: "認知科学における動物の能力。抽象論の読解。" },
+            { id: 32, level: 3, uni: "関西学院大学", faculty: "全学部", type: "論説", title: "農業革命と人類史", cse: 2300, desc: "人類史の転換点についての考察。言い換えと因果関係。" },
+            { id: 33, level: 3, uni: "関西学院大学", faculty: "全学部", type: "論説", title: "北米先住民族の社会", cse: 2300, desc: "文化人類学的な社会構造の分析。西洋社会との対比。" },
+            { id: 34, level: 3, uni: "関西学院大学", faculty: "全学部", type: "論説", title: "動物の未来予測", cse: 2300, desc: "動物の認知能力と未来計画。実験内容の正確な把握。" },
+            { id: 7, level: 3, uni: "青山学院大学", faculty: "経営", type: "論説", title: "日本の近代化と敗戦", cse: 2350, desc: "日本の近現代史と社会変容。高度な歴史・社会語彙。" },
+            { id: 17, level: 3, uni: "慶應義塾大学", faculty: "法", type: "会話文", title: "初対面の会話", cse: 2400, desc: "自然な会話の流れと省略の理解。高度な口語表現。" },
+            { id: 21, level: 3, uni: "中央大学", faculty: "法", type: "論説(和訳)", title: "手作業と脳の関係", cse: 2400, desc: "脳科学的視点からの手作業の効用。複雑な構文解析と和訳。" },
+            { id: 22, level: 3, uni: "中央大学", faculty: "法", type: "論説", title: "デジタル時代のパラドックス", cse: 2400, desc: "SNS社会の皮肉と逆説。著者の意図を読み取る力。" },
+            { id: 6, level: 3, uni: "青山学院大学", faculty: "文", type: "論説(和訳)", title: "魔術の定義", cse: 2450, desc: "魔術の哲学的・社会的定義。抽象度の高い英文和訳。" },
+            { id: 16, level: 3, uni: "慶應義塾大学", faculty: "法", type: "エッセイ", title: "魔術師Melchior", cse: 2550, desc: "超難関語彙を含む文学的エッセイ。文脈からの語義推測力。" }
+        ];
+
+        function createCard(problem) {
+            const genreColors = {
+                "論説": "bg-blue-100 text-blue-800",
+                "論説(グラフ)": "bg-indigo-100 text-indigo-800",
+                "論説(整序)": "bg-sky-100 text-sky-800",
+                "論説(和訳)": "bg-cyan-100 text-cyan-800",
+                "会話文": "bg-emerald-100 text-emerald-800",
+                "エッセイ": "bg-orange-100 text-orange-800",
+                "エッセイ(整序)": "bg-amber-100 text-amber-800",
+            };
+            const badgeColor = genreColors[problem.type] || "bg-gray-100 text-gray-800";
+
+            return `
+                <div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden card-hover flex flex-col h-full">
+                    <div class="p-6 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="${badgeColor} text-xs font-bold px-2.5 py-0.5 rounded border border-opacity-20">${problem.type}</span>
+                            <span class="text-slate-400 text-xs font-mono">No.${problem.id}</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-800 mb-1 leading-snug">${problem.title}</h3>
+                        <p class="text-sm text-slate-500 mb-4 font-medium">${problem.uni} <span class="text-xs text-slate-400">(${problem.faculty})</span></p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-3">
+                            ${problem.desc}
+                        </p>
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded">推奨CSE: ${problem.cse}~</span>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 mt-auto grid grid-cols-2 gap-3">
+                        <a href="pdf/${problem.id}.pdf" target="_blank" class="block w-full text-center bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-400 font-semibold py-2 px-2 rounded-lg transition duration-200 flex items-center justify-center gap-2 text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                            問題
+                        </a>
+                        <a href="pdf/問題${problem.id}_解説.pdf" target="_blank" class="block w-full text-center bg-sky-600 border border-sky-600 text-white hover:bg-sky-700 hover:border-sky-700 font-semibold py-2 px-2 rounded-lg transition duration-200 flex items-center justify-center gap-2 text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                            </svg>
+                            解説
+                        </a>
+                    </div>
+                </div>
+            `;
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const containers = {
+                1: document.getElementById('level1-container'),
+                2: document.getElementById('level2-container'),
+                3: document.getElementById('level3-container')
+            };
+
+            problems.forEach(problem => {
+                if (containers[problem.level]) {
+                    containers[problem.level].innerHTML += createCard(problem);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
